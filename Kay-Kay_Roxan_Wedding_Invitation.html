@@ -1,0 +1,599 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kay-Kay & Roxan Cane | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;500;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    background: #fffaf2;
+    color: #5c4935;
+    font-family: 'Poppins', sans-serif;
+}
+
+:root {
+    --gold: #bd9855;
+    --dark-gold: #92703b;
+    --cream: #fffaf2;
+    --light-gold: #eee0c2;
+}
+
+nav {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 100;
+    background: rgba(255,250,242,.95);
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    padding: 15px 8px;
+    box-shadow: 0 2px 12px #00000010;
+}
+
+nav a {
+    color: #80643c;
+    text-decoration: none;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin: 8px 13px;
+    transition: .3s;
+}
+
+nav a:hover {
+    color: #bd9855;
+}
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 100px 20px 50px;
+    background:
+    linear-gradient(rgba(40,30,15,.35), rgba(40,30,15,.4)),
+    url("https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 750px;
+    animation: appear 2s ease;
+}
+
+.hero small {
+    letter-spacing: 5px;
+    font-size: 12px;
+}
+
+.hero h1 {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(55px, 9vw, 100px);
+    font-weight: normal;
+    margin: 25px 0;
+    color: #f8e8c5;
+}
+
+.hero p {
+    letter-spacing: 3px;
+    font-size: 13px;
+}
+
+.hero .date {
+    margin-top: 30px;
+    font-size: 16px;
+}
+
+.gold-line {
+    width: 90px;
+    height: 1px;
+    background: var(--gold);
+    margin: 25px auto;
+}
+
+.section {
+    padding: 90px 20px;
+    text-align: center;
+}
+
+.subtitle {
+    color: var(--gold);
+    letter-spacing: 4px;
+    font-size: 11px;
+    text-transform: uppercase;
+}
+
+.section h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(30px, 5vw, 43px);
+    font-weight: 500;
+    margin: 15px 0;
+    color: #8d7047;
+}
+
+.script {
+    font-family: 'Great Vibes', cursive;
+    font-size: 42px;
+    color: var(--gold);
+}
+
+.intro {
+    max-width: 650px;
+    margin: auto;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.couple {
+    background: #f7efdf;
+}
+
+.couple-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 35px;
+    margin-top: 35px;
+}
+
+.person {
+    width: 280px;
+}
+
+.person img {
+    width: 100%;
+    height: 350px;
+    object-fit: cover;
+    border: 7px solid white;
+    box-shadow: 0 8px 25px #00000015;
+}
+
+.person h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-top: 18px;
+    color: #8d7047;
+}
+
+.ampersand {
+    font-family: 'Great Vibes', cursive;
+    color: var(--gold);
+    font-size: 60px;
+}
+
+.story {
+    max-width: 750px;
+    margin: auto;
+    line-height: 2;
+    font-size: 14px;
+}
+
+.countdown {
+    background:
+    linear-gradient(#49351d99,#49351d99),
+    url("https://images.unsplash.com/photo-1519225421980-715cb0215aed?auto=format&fit=crop&w=1800&q=85");
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.countdown h2 {
+    color: #f5dfb5;
+}
+
+.timer {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 35px;
+}
+
+.time-box {
+    min-width: 90px;
+    padding: 20px;
+    border: 1px solid #e5ca91;
+    background: #ffffff15;
+}
+
+.time-box strong {
+    display: block;
+    font-size: 32px;
+    color: #f5dfb5;
+}
+
+.time-box span {
+    font-size: 10px;
+    letter-spacing: 2px;
+}
+
+.details {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-top: 35px;
+}
+
+.detail-card {
+    width: 280px;
+    padding: 35px 20px;
+    background: white;
+    border: 1px solid #eadbbd;
+    box-shadow: 0 8px 20px #00000008;
+}
+
+.detail-card .symbol {
+    font-size: 35px;
+    color: var(--gold);
+}
+
+.detail-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    margin: 15px 0;
+    color: #8d7047;
+}
+
+.detail-card p {
+    font-size: 13px;
+    line-height: 2;
+}
+
+.gallery {
+    background: #f7efdf;
+}
+
+.gallery-grid {
+    max-width: 1000px;
+    margin: 35px auto 0;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 15px;
+}
+
+.gallery-grid img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    transition: .4s;
+}
+
+.gallery-grid img:hover {
+    transform: scale(1.03);
+}
+
+.entourage-list {
+    max-width: 700px;
+    margin: 35px auto 0;
+    line-height: 2.5;
+}
+
+.entourage-list h3 {
+    color: var(--gold);
+    font-family: 'Playfair Display', serif;
+    margin-top: 25px;
+}
+
+.rsvp {
+    background: #f7efdf;
+}
+
+.rsvp form {
+    max-width: 450px;
+    margin: 30px auto 0;
+}
+
+.rsvp input, .rsvp select {
+    width: 100%;
+    padding: 14px;
+    margin: 9px 0;
+    border: 1px solid #d8c49e;
+    background: white;
+    font-family: inherit;
+}
+
+button {
+    background: var(--gold);
+    color: white;
+    border: none;
+    padding: 14px 35px;
+    margin-top: 15px;
+    letter-spacing: 2px;
+    cursor: pointer;
+    transition: .3s;
+}
+
+button:hover {
+    background: var(--dark-gold);
+}
+
+footer {
+    padding: 55px 20px;
+    text-align: center;
+    background: #6e5636;
+    color: white;
+}
+
+footer h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    color: #f5dfb5;
+    font-weight: normal;
+}
+
+footer p {
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-top: 12px;
+}
+
+@keyframes appear {
+    from { opacity: 0; transform: translateY(25px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+@media(max-width:600px) {
+    nav a {
+        font-size: 9px;
+        margin: 6px;
+    }
+
+    .section {
+        padding: 65px 18px;
+    }
+
+    .ampersand {
+        width: 100%;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <a href="#home">HOME</a>
+    <a href="#couple">COUPLE</a>
+    <a href="#story">OUR STORY</a>
+    <a href="#details">DETAILS</a>
+    <a href="#gallery">GALLERY</a>
+    <a href="#rsvp">RSVP</a>
+</nav>
+
+<!-- HOME -->
+<section class="hero" id="home">
+    <div class="hero-content">
+        <small>THE WEDDING CELEBRATION OF</small>
+
+        <h1>Kay-Kay & Roxan Cane</h1>
+
+        <div class="gold-line"></div>
+
+        <p>TOGETHER WITH THEIR FAMILIES</p>
+        <p>REQUEST THE PLEASURE OF YOUR COMPANY</p>
+
+        <div class="date">DECEMBER 25, 2026</div>
+    </div>
+</section>
+
+<!-- INTRODUCTION -->
+<section class="section">
+    <p class="subtitle">A beautiful beginning</p>
+    <h2>Two Hearts, One Love</h2>
+    <div class="gold-line"></div>
+
+    <p class="intro">
+        With love in our hearts and joy in our souls,
+        we invite you to witness the beginning of our
+        forever. Your presence will make our special
+        day even more meaningful.
+    </p>
+</section>
+
+<!-- COUPLE -->
+<section class="section couple" id="couple">
+    <p class="subtitle">Meet the couple</p>
+    <h2>The Bride & Groom</h2>
+
+    <div class="couple-container">
+        <div class="person">
+            <img src="bride.jpg" alt="Bride">
+            <h3>Kay-Kay</h3>
+            <p>The Bride</p>
+        </div>
+
+        <div class="ampersand">&</div>
+
+        <div class="person">
+            <img src="groom.jpg" alt="Groom">
+            <h3>Roxan Cane</h3>
+            <p>The Groom</p>
+        </div>
+    </div>
+</section>
+
+<!-- STORY -->
+<section class="section" id="story">
+    <p class="subtitle">Our journey</p>
+    <h2>Our Love Story</h2>
+    <div class="gold-line"></div>
+
+    <p class="story">
+        Every love story is beautiful, but ours is our favorite.
+        Through every moment, every smile, and every memory,
+        our journey has brought us to this special day.
+        We are excited to begin a new chapter together
+        and share this celebration with the people we love.
+    </p>
+</section>
+
+<!-- COUNTDOWN -->
+<section class="section countdown">
+    <p class="subtitle">Save the date</p>
+    <h2>Counting Down to Forever</h2>
+
+    <div class="timer">
+        <div class="time-box">
+            <strong id="days">00</strong>
+            <span>DAYS</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="hours">00</strong>
+            <span>HOURS</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="minutes">00</strong>
+            <span>MINUTES</span>
+        </div>
+
+        <div class="time-box">
+            <strong id="seconds">00</strong>
+            <span>SECONDS</span>
+        </div>
+    </div>
+</section>
+
+<!-- DETAILS -->
+<section class="section" id="details">
+    <p class="subtitle">Join our celebration</p>
+    <h2>Wedding Details</h2>
+
+    <div class="details">
+        <div class="detail-card">
+            <div class="symbol">♧</div>
+            <h3>Ceremony</h3>
+            <p>December 25, 2026</p>
+            <p>10:00 AM</p>
+            <p>Wedding Church</p>
+        </div>
+
+        <div class="detail-card">
+            <div class="symbol">♡</div>
+            <h3>Reception</h3>
+            <p>December 25, 2026</p>
+            <p>12:00 PM</p>
+            <p>Wedding Reception Venue</p>
+        </div>
+    </div>
+</section>
+
+<!-- GALLERY -->
+<section class="section gallery" id="gallery">
+    <p class="subtitle">Beautiful memories</p>
+    <h2>Our Gallery</h2>
+    <div class="gold-line"></div>
+
+    <div class="gallery-grid">
+        <img src="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=700&q=80" alt="Wedding photo">
+        <img src="https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=700&q=80" alt="Wedding photo">
+        <img src="https://images.unsplash.com/photo-1537633552985-df8429e8048b?auto=format&fit=crop&w=700&q=80" alt="Wedding photo">
+        <img src="https://images.unsplash.com/photo-1523438885200-e635ba2c371e?auto=format&fit=crop&w=700&q=80" alt="Wedding photo">
+    </div>
+</section>
+
+<!-- ENTOURAGE -->
+<section class="section">
+    <p class="subtitle">With our loved ones</p>
+    <h2>Wedding Entourage</h2>
+
+    <div class="entourage-list">
+        <h3>Parents of the Bride</h3>
+        <p>[Bride's Parents]</p>
+
+        <h3>Parents of the Groom</h3>
+        <p>[Groom's Parents]</p>
+
+        <h3>Principal Sponsors</h3>
+        <p>[Names of Sponsors]</p>
+
+        <h3>Best Man</h3>
+        <p>[Name]</p>
+
+        <h3>Maid of Honor</h3>
+        <p>[Name]</p>
+
+        <h3>Bridesmaids & Groomsmen</h3>
+        <p>[Names of Entourage]</p>
+    </div>
+</section>
+
+<!-- RSVP -->
+<section class="section rsvp" id="rsvp">
+    <p class="subtitle">We saved you a seat</p>
+    <h2>Kindly Respond</h2>
+
+    <p class="intro">
+        Your presence is the greatest gift.
+        Please let us know if you can join us.
+    </p>
+
+    <a href="https://docs.google.com/forms/d/1UKL21-stBhAgHRfL2Gz7Eo77YSSI5a-73cAZfIpB5Lg/viewform"
+       target="_blank" rel="noopener noreferrer">
+        <button type="button">CONFIRM YOUR ATTENDANCE</button>
+    </a>
+</section>
+
+<!-- FOOTER -->
+<footer>
+    <h2>Kay-Kay & Roxan Cane</h2>
+    <p>DECEMBER 25, 2026</p>
+    <br>
+    <p>FOREVER BEGINS HERE</p>
+    <p>WITH LOVE, ALWAYS.</p>
+</footer>
+
+<script>
+// CHANGE THIS DATE TO YOUR ACTUAL WEDDING DATE
+const weddingDate = new Date("December 25, 2026 10:00:00").getTime();
+
+function updateCountdown() {
+    const now = new Date().getTime();
+    const distance = weddingDate - now;
+
+    if (distance <= 0) {
+        document.getElementById("days").innerText = "00";
+        document.getElementById("hours").innerText = "00";
+        document.getElementById("minutes").innerText = "00";
+        document.getElementById("seconds").innerText = "00";
+        return;
+    }
+
+    document.getElementById("days").innerText =
+        Math.floor(distance / (1000 * 60 * 60 * 24));
+
+    document.getElementById("hours").innerText =
+        Math.floor((distance / (1000 * 60 * 60)) % 24);
+
+    document.getElementById("minutes").innerText =
+        Math.floor((distance / (1000 * 60)) % 60);
+
+    document.getElementById("seconds").innerText =
+        Math.floor((distance / 1000) % 60);
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+
+
+</script>
+
+</body>
+</html>
